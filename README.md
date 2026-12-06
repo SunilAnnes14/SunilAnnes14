@@ -59,14 +59,14 @@ const sunil = {
 
 <div align="center">
 
-<a href="https://github.com/SunilAnnes14/chennai-floodwatch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=chennai-floodwatch&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="chennai-floodwatch"/></a>
-<a href="https://github.com/SunilAnnes14/DataSentry-new"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=DataSentry-new&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="DataSentry-new"/></a>
+<a href="https://github.com/SunilAnnes14/chennai-floodwatch"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-chennai-floodwatch.svg" width="49%" alt="chennai-floodwatch"/></a>
+<a href="https://github.com/SunilAnnes14/DataSentry-new"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-DataSentry-new.svg" width="49%" alt="DataSentry-new"/></a>
 
-<a href="https://github.com/SunilAnnes14/voice-cloner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=voice-cloner&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="voice-cloner"/></a>
-<a href="https://github.com/SunilAnnes14/CareerGapAI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=CareerGapAI&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="CareerGapAI"/></a>
+<a href="https://github.com/SunilAnnes14/voice-cloner"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-voice-cloner.svg" width="49%" alt="voice-cloner"/></a>
+<a href="https://github.com/SunilAnnes14/CareerGapAI"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-CareerGapAI.svg" width="49%" alt="CareerGapAI"/></a>
 
-<a href="https://github.com/SunilAnnes14/kolly-guess-game"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=kolly-guess-game&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="kolly-guess-game"/></a>
-<a href="https://github.com/SunilAnnes14/sunilannes_SK_portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SunilAnnes14&repo=sunilannes_SK_portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117" width="49%" alt="sunilannes_SK_portfolio"/></a>
+<a href="https://github.com/SunilAnnes14/kolly-guess-game"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-kolly-guess-game.svg" width="49%" alt="kolly-guess-game"/></a>
+<a href="https://github.com/SunilAnnes14/sunilannes_SK_portfolio"><img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/pin-sunilannes_SK_portfolio.svg" width="49%" alt="sunilannes_SK_portfolio"/></a>
 
 <br/>
 
@@ -207,8 +207,8 @@ const sunil = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SunilAnnes14&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github" height="180" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SunilAnnes14&theme=tokyonight&hide_border=true&layout=donut&count_private=true" height="180" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/stats.svg" height="180" alt="GitHub Stats"/>
+<img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/top-langs.svg" height="180" alt="Top Languages"/>
 
 <br/><br/>
 
@@ -216,12 +216,8 @@ const sunil = {
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=SunilAnnes14&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=7" alt="GitHub Trophies"/>
-
-<br/><br/>
-
-<a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SunilAnnes14&theme=tokyo-night&hide_border=true&area=true&area_color=00D9FF&line=00D9FF&point=FFFFFF" alt="Activity Graph"/>
+<a href="https://github.com/SunilAnnes14">
+  <img src="https://raw.githubusercontent.com/SunilAnnes14/SunilAnnes14/output/activity-graph.svg" alt="Activity Graph"/>
 </a>
 
 <br/><br/>

@@ -1,8 +1,8 @@
-name: Generate contribution snake
+name: Generate profile stats and contribution snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,6 +15,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Self-hosted replacement for github-readme-stats / activity-graph,
+      # whose public Vercel instances are down and stopped updating the README.
+      - name: Generate stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          python .github/scripts/generate_stats.py ${{ github.repository_owner }} dist
+          chennai-floodwatch DataSentry-new voice-cloner CareerGapAI kolly-guess-game sunilannes_SK_portfolio
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
