@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="190" viewBox="0 0 350 190" role="img" aria-label="Most Used Languages">
+<style>
+  .title { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:600; font-size:18px; fill:#70a5fd; }
+  .label { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:600; font-size:14px; fill:#38bdae; }
+  .value { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:700; font-size:14px; fill:#38bdae; }
+  .muted { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-size:12px; fill:#a9b1d6; }
+</style>
+<rect x="0.5" y="0.5" rx="4.5" width="349" height="189" fill="#0d1117"/>
+<text x="25" y="35" class="title">Most Used Languages</text>
+<mask id="m"><rect x="25" y="55" width="300" height="8" rx="4" fill="#fff"/></mask>
+<g mask="url(#m)"><rect x="25.00" y="55" width="120.25" height="8" fill="#3178c6"/><rect x="145.25" y="55" width="81.54" height="8" fill="#3572A5"/><rect x="226.79" y="55" width="64.68" height="8" fill="#f1e05a"/><rect x="291.47" y="55" width="12.78" height="8" fill="#663399"/><rect x="304.25" y="55" width="10.30" height="8" fill="#DA5B0B"/><rect x="314.55" y="55" width="9.38" height="8" fill="#e34c26"/><rect x="323.94" y="55" width="0.94" height="8" fill="#AA6746"/><rect x="324.87" y="55" width="0.13" height="8" fill="#C1F12E"/></g>
+<g class="fade" style="animation-delay:150ms"><circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="muted">TypeScript 40.1%</text></g>
+<g class="fade" style="animation-delay:250ms"><circle cx="180" cy="86" r="5" fill="#3572A5"/><text x="191" y="90" class="muted">Python 27.2%</text></g>
+<g class="fade" style="animation-delay:350ms"><circle cx="30" cy="111" r="5" fill="#f1e05a"/><text x="41" y="115" class="muted">JavaScript 21.6%</text></g>
+<g class="fade" style="animation-delay:450ms"><circle cx="180" cy="111" r="5" fill="#663399"/><text x="191" y="115" class="muted">CSS 4.3%</text></g>
+<g class="fade" style="animation-delay:550ms"><circle cx="30" cy="136" r="5" fill="#DA5B0B"/><text x="41" y="140" class="muted">Jupyter Notebook 3.4%</text></g>
+<g class="fade" style="animation-delay:650ms"><circle cx="180" cy="136" r="5" fill="#e34c26"/><text x="191" y="140" class="muted">HTML 3.1%</text></g>
+<g class="fade" style="animation-delay:750ms"><circle cx="30" cy="161" r="5" fill="#AA6746"/><text x="41" y="165" class="muted">Solidity 0.3%</text></g>
+<g class="fade" style="animation-delay:850ms"><circle cx="180" cy="161" r="5" fill="#C1F12E"/><text x="191" y="165" class="muted">Batchfile 0.0%</text></g>
+</svg>
