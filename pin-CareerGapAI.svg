@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="CareerGapAI">
+<style>
+  .title { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:600; font-size:18px; fill:#70a5fd; }
+  .label { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:600; font-size:14px; fill:#38bdae; }
+  .value { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-weight:700; font-size:14px; fill:#38bdae; }
+  .muted { font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif; font-size:12px; fill:#a9b1d6; }
+</style>
+<rect x="0.5" y="0.5" rx="4.5" width="399" height="139" fill="#0d1117"/>
+<text x="25" y="35" class="title">CareerGapAI</text>
+<text x="25" y="62" class="muted">No description provided</text>
+<circle cx="31" cy="111" r="6" fill="#3572A5"/>
+<text x="43" y="116" class="muted">Python</text>
+<text x="103" y="116" class="muted">★ 0</text>
+<text x="158" y="116" class="muted">⑂ 0</text>
+</svg>
